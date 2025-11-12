@@ -1,2 +1,3 @@
 # Morgan_Memories
-Projeto Site Individual - Red Dead Redemption 2
+Projeto Site Individual
+Jogo Red Dead Redemption 2
