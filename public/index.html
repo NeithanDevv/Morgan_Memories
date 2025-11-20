@@ -1,82 +1,92 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>AquaTech | Página Inicial</title>
-
-    <script src="./js/sessao.js"></script>
+    <title>Morgan Memories | Página Inicial</title>
 
     <link rel="stylesheet" href="./css/estilo.css">
     <link rel="icon" href="./assets/icon/favicon2.ico">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
 </head>
 
 <body>
-    <div class="header">
-      <div class="container">
-        <h1 class="titulo">AquaTech</h1>
-        <ul class="navbar">
-          <li class="agora">
-            <a href="#">Inicial</a>
-          </li>
-          <li>
-            <a href="simulador.html">Simulador</a>
-          </li>
-          <li>|</li>
-          <li>
-            <a href="login.html">Login</a>
-          </li>
-          <li>
-            <a href="cadastro.html">Cadastro</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  
-    <div class="banner">
-      <div class="container">
-        <p>Preservando <span>hoje</span> para existirem <span>amanhã</span>.</p>
-      </div>
-    </div>
-  
-    <div class="social">
-      <div class="container">
-        <div class="boxes">
-          <div class="box">
-            <img src="assets/imgs/planet-earth_color.png">
-            <h4>Missão</h4>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et, quas cupiditate asperiores provident magnam
-              vitae illum iusto fugiat atque deleniti nulla sed iure suscipit, laborum, aliquid accusantium cum dicta
-              minima.</p>
-          </div>
-          <div class="box">
-            <img src="assets/imgs/lightbulb_color.png">
-            <h4>Visão</h4>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et, quas cupiditate asperiores provident magnam
-              vitae illum iusto fugiat atque deleniti nulla sed iure suscipit, laborum, aliquid accusantium cum dicta
-              minima.</p>
-          </div>
-          <div class="box">
-            <img src="assets/imgs/growth_color.png">
-            <h4>Valores</h4>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et, quas cupiditate asperiores provident magnam
-              vitae illum iusto fugiat atque deleniti nulla sed iure suscipit, laborum, aliquid accusantium cum dicta
-              minima.</p>
-          </div>
+
+    <!-- HEADER -->
+    <header class="header-rdr">
+        <div class="container-rdr">
+            <h1 class="logo">MORGAN MEMORIES</h1>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                </ul>
+            </nav>
         </div>
-      </div>
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner-rdr">
+        <img src="./assets/imgs/Logo_rdr.jpg" class="banner-img">
+
+        <p class="banner-frase">
+             Você agora pode relembrar esse jogo <br>
+             que marcou a era da Rockstar <br>
+             testando o quanto sabe sobre e <br>
+             vivendo o tributo para <span>Arthur Morgan!</span> <br><br><br>
+            “A vingança é um jogo para tolos…” <br>
+            <span>- Arthur Morgan</span>  
+        </p>
+    </section>
+
+
+    <!-- MAPA -->
+    <section class="mapa-section">
+        <h2>MAPA DO JOGO</h2>
+        <img src="./assets/imgs/Mapa1_rdr.webp" class="mapa-img">
+    </section>
+
+
+    <!-- SEÇÃO TEXTO + IMAGEM -->
+    <section class="frase-rdr">
+        <div class="frase-container">
+            <p>
+                Sabe, a única coisa que sempre importou para mim foi a lealdade.  
+                Era tudo o que eu conhecia. Era tudo o que eu sempre acreditei.
+                <br><br>
+                <strong>Arthur Morgan para John Marston em “A Ponte para Lugar Nenhum”.</strong>
+            </p>
+
+            <img src="./assets/imgs/John_Arthur.webp">
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer-rdr">
+    <div class="footer-container">
+
+        <p class="footer-text">MORGAN_MEMORIES © 2025 | TODOS OS DIREITOS RESERVADOS</p><br>
+        <p class="footer-text">Visite minhas redes profissionais!</p>
+        
+        <div class="footer-links">
+            <a href="https://www.linkedin.com/in/SEU-LINKEDIIN" target="_blank">
+                <img src="./assets/icon/linkedin.webp" alt="LinkedIn">
+            </a>
+
+            <a href="https://github.com/SEU-GITHUB" target="_blank">
+                <img src="./assets/icon/git.png" alt="GitHub">
+            </a>
+        </div>
+
     </div>
-  
-    <div class="footer">
-      <div class="container">
-        <h4>Feito com amor por aluno &hearts; SPTech &copy; 2023</h4>
-        <span class="version">v1.0.0</span>
-      </div>
-    </div>
-  </body>
+</footer>
+
+
+</body>
 
 </html>
