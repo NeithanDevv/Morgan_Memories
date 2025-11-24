@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruzadinha RDR2</title>
+    <link rel="stylesheet" href="./../css/perguntas.css">
+</head>
+
+<body>
+
+<div class="card-cruzadinha">
+
+    <h1>Teste seu conhecimento em RDR2</h1>
+
+    <div class="cruzadinha">
+
+        <!-- 1 - ARTHUR (6 letras) -->
+        <input class="celula" id="p1_1" maxlength="1">
+        <input class="celula" id="p1_2" maxlength="1">
+        <input class="celula" id="p1_3" maxlength="1">
+        <input class="celula" id="p1_4" maxlength="1">
+        <input class="celula" id="p1_5" maxlength="1">
+        <input class="celula" id="p1_6" maxlength="1">
+
+        <!-- 2 - BLACKWATER (10 letras) -->
+        <input class="celula" id="p2_1" maxlength="1">
+        <input class="celula" id="p2_2" maxlength="1">
+        <input class="celula" id="p2_3" maxlength="1">
+        <input class="celula" id="p2_4" maxlength="1">
+        <input class="celula" id="p2_5" maxlength="1">
+        <input class="celula vazia" disabled>
+
+
+        <!-- 3 - DOWNES (6 letras) -->
+        <input class="celula" id="p3_1" maxlength="1">
+        <input class="celula" id="p3_2" maxlength="1">
+        <input class="celula" id="p3_3" maxlength="1">
+        <input class="celula" id="p3_4" maxlength="1">
+        <input class="celula" id="p3_5" maxlength="1">
+        <input class="celula" id="p3_6" maxlength="1">
+
+        <!-- 4 - MARY (4 letras) -->
+        <input class="celula" id="p4_1" maxlength="1">
+        <input class="celula" id="p4_2" maxlength="1">
+        <input class="celula" id="p4_3" maxlength="1">
+        <input class="celula" id="p4_4" maxlength="1">
+        <input class="celula vazia" disabled>
+        <input class="celula vazia" disabled>
+
+        <!-- 5 - FOOLS (5 letras) -->
+        <input class="celula" id="p5_1" maxlength="1">
+        <input class="celula" id="p5_2" maxlength="1">
+        <input class="celula" id="p5_3" maxlength="1">
+        <input class="celula" id="p5_4" maxlength="1">
+        <input class="celula" id="p5_5" maxlength="1">
+        <input class="celula vazia" disabled>
+
+        <!-- 6 - DUTCH (5 letras) -->
+        <input class="celula" id="p6_1" maxlength="1">
+        <input class="celula" id="p6_2" maxlength="1">
+        <input class="celula" id="p6_3" maxlength="1">
+        <input class="celula" id="p6_4" maxlength="1">
+        <input class="celula" id="p6_5" maxlength="1">
+        <input class="celula vazia" disabled>
+
+        </div>
+
+    <button onclick="validar()">Validar</button>
+
+    <p id="resultado"></p>
+
+    <h2>Perguntas</h2>
+    <p>1. Nome do protagonista de RDR 2.</p>
+    <p>2. Nome do "Rato" da gangue.</p>
+    <p>3. Missão onde Arthur pega tuberculose.</p>
+    <p>4. Nome do amor de Arthur Morgan.</p>
+    <p>5. “A vingança é um jogo para ____”.</p>
+    <p>6. Nome do líder da gangue Van Der Linde.</p>
+
+</div>
+
+<script src="./../js/perguntas.js"></script>
+
+</body>
+</html>
+
+<script>
+var respostas = {
+    // ARTHUR
+    p1_1: "A", p1_2: "R", p1_3: "T", p1_4: "H", p1_5: "U", p1_6: "R",
+
+    // BLACKWATER
+    p2_1: "M", p2_2: "I", p2_3: "C", p2_4: "A", p2_5: "H",
+
+    // DOWNES
+    p3_1: "D", p3_2: "O", p3_3: "W", p3_4: "N", p3_5: "E", p3_6: "S",
+
+    // MARY
+    p4_1: "M", p4_2: "A", p4_3: "R", p4_4: "Y",
+
+    // FOOLS
+    p5_1: "F", p5_2: "O", p5_3: "O", p5_4: "L", p5_5: "S",
+
+    // DUTCH
+    p6_1: "D", p6_2: "U", p6_3: "T", p6_4: "C", p6_5: "H"
+};
+
+function validar() {
+    var acertos = 0;
+    var erros = 0;
+
+    for (var id in respostas) {
+        var campo = document.getElementById(id);
+        var letra = campo.value.toUpperCase();
+
+        if (letra === respostas[id]) {
+            campo.style.background = "#8fdb8f";
+            acertos++;
+        } else {
+            campo.style.background = "#ff8c8c";
+            campo.value = respostas[id];
+            erros++;
+        }
+    }
+
+    document.getElementById("resultado").innerText =
+        "Acertos: " + acertos + " | Erros: " + erros;
+}
+</script>
